@@ -1,0 +1,244 @@
+{
+  "benches": 3,
+  "setup": 10,
+  "policy": 1,
+  "shift": 240,
+  "jobs": [
+    {
+      "id": "TC-01",
+      "group": "CAN",
+      "after": [],
+      "duration": 25,
+      "priority": 3,
+      "due": 65
+    },
+    {
+      "id": "TC-02",
+      "group": "Power",
+      "after": [],
+      "duration": 38,
+      "priority": 3,
+      "due": 65
+    },
+    {
+      "id": "TC-03",
+      "group": "UI",
+      "after": [],
+      "duration": 26,
+      "priority": 4,
+      "due": 65
+    },
+    {
+      "id": "TC-04",
+      "group": "Power",
+      "after": [],
+      "duration": 17,
+      "priority": 5,
+      "due": 65
+    },
+    {
+      "id": "TC-05",
+      "group": "CAN",
+      "after": [
+        "TC-01"
+      ],
+      "duration": 40,
+      "priority": 5,
+      "due": 113
+    },
+    {
+      "id": "TC-06",
+      "group": "Power",
+      "after": [
+        "TC-02",
+        "TC-03"
+      ],
+      "duration": 24,
+      "priority": 5,
+      "due": 113
+    },
+    {
+      "id": "TC-07",
+      "group": "UI",
+      "after": [
+        "TC-03"
+      ],
+      "duration": 24,
+      "priority": 2,
+      "due": 113
+    },
+    {
+      "id": "TC-08",
+      "group": "Power",
+      "after": [
+        "TC-04"
+      ],
+      "duration": 32,
+      "priority": 2,
+      "due": 113
+    },
+    {
+      "id": "TC-09",
+      "group": "CAN",
+      "after": [
+        "TC-05"
+      ],
+      "duration": 13,
+      "priority": 4,
+      "due": 161
+    },
+    {
+      "id": "TC-10",
+      "group": "Power",
+      "after": [
+        "TC-06"
+      ],
+      "duration": 38,
+      "priority": 4,
+      "due": 161
+    },
+    {
+      "id": "TC-11",
+      "group": "UI",
+      "after": [
+        "TC-07",
+        "TC-08"
+      ],
+      "duration": 9,
+      "priority": 4,
+      "due": 161
+    },
+    {
+      "id": "TC-12",
+      "group": "Power",
+      "after": [
+        "TC-08"
+      ],
+      "duration": 11,
+      "priority": 2,
+      "due": 161
+    },
+    {
+      "id": "TC-13",
+      "group": "CAN",
+      "after": [
+        "TC-09"
+      ],
+      "duration": 18,
+      "priority": 4,
+      "due": 209
+    },
+    {
+      "id": "TC-14",
+      "group": "Power",
+      "after": [
+        "TC-10"
+      ],
+      "duration": 37,
+      "priority": 3,
+      "due": 209
+    },
+    {
+      "id": "TC-15",
+      "group": "UI",
+      "after": [
+        "TC-11"
+      ],
+      "duration": 19,
+      "priority": 4,
+      "due": 209
+    },
+    {
+      "id": "TC-16",
+      "group": "Power",
+      "after": [
+        "TC-12",
+        "TC-13"
+      ],
+      "duration": 25,
+      "priority": 3,
+      "due": 209
+    },
+    {
+      "id": "TC-17",
+      "group": "CAN",
+      "after": [
+        "TC-13"
+      ],
+      "duration": 21,
+      "priority": 3,
+      "due": 257
+    },
+    {
+      "id": "TC-18",
+      "group": "Power",
+      "after": [
+        "TC-14"
+      ],
+      "duration": 42,
+      "priority": 2,
+      "due": 257
+    },
+    {
+      "id": "TC-19",
+      "group": "UI",
+      "after": [
+        "TC-15"
+      ],
+      "duration": 24,
+      "priority": 4,
+      "due": 257
+    },
+    {
+      "id": "TC-20",
+      "group": "Power",
+      "after": [
+        "TC-16"
+      ],
+      "duration": 22,
+      "priority": 5,
+      "due": 257
+    },
+    {
+      "id": "TC-21",
+      "group": "CAN",
+      "after": [
+        "TC-17",
+        "TC-18"
+      ],
+      "duration": 11,
+      "priority": 5,
+      "due": 305
+    },
+    {
+      "id": "TC-22",
+      "group": "Power",
+      "after": [
+        "TC-18"
+      ],
+      "duration": 11,
+      "priority": 3,
+      "due": 305
+    },
+    {
+      "id": "TC-23",
+      "group": "UI",
+      "after": [
+        "TC-19"
+      ],
+      "duration": 45,
+      "priority": 3,
+      "due": 305
+    },
+    {
+      "id": "TC-24",
+      "group": "Power",
+      "after": [
+        "TC-20"
+      ],
+      "duration": 20,
+      "priority": 3,
+      "due": 305
+    }
+  ]
+}
